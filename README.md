@@ -129,4 +129,8 @@ The tests run offscreen and cover:
 - This is a UI theme only. It does not collect, send or store any data and makes no network requests.
 - The native blur calls only change how your own window is drawn. They use Windows APIs (`dwmapi`, `user32`), one of which is undocumented. Test on your target Windows versions.
 - All screenshots and demo text are fictional. Do not commit screenshots of real accounts, tokens, server / channel / user IDs or trades when you use this theme in your own project.
-- Provided as-is, without warranty.
+- Provided as-is, without warranty (see [LICENSE](LICENSE)).
+
+## License
+
+[MIT](LICENSE) © 2026 gongxy810. You may use, copy, modify and redistribute this theme, including in commercial and closed-source projects, as long as the copyright and licence notice are kept.
